@@ -187,7 +187,7 @@ dependencies {
     implementation 'androidx.core:core-splashscreen:1.2.0'
     implementation "co.median.android:icons:$iconsVersion"
     testImplementation 'junit:junit:4.13.2'
-    testImplementation 'org.json:json:20240303'
+    testImplementation 'org.json:json:20260814'
     implementation "co.median:median-core:$medianCoreVersion"
     /**** end all apps ****/
 
